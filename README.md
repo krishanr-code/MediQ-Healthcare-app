@@ -34,10 +34,9 @@ This application brings together essential healthcare functions into one streaml
 ### Prerequisites
 
 - Node.js installed on your machine
-
+- Create a .env file and add the necessary APIs and URLs (Use .env.example for reference code)
+  
 ### Installation
-
-Prerequisites: Node.js
 
 1. Install dependencies:
    ```bash
