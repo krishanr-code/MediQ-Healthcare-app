@@ -1,0 +1,11 @@
+{
+  "name": "Remix: RRR MediQ PB",
+  "description": "Digital Healthcare Appointment and Queue Management System for finding hospitals, tracking live queue busyness, and booking slots.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
